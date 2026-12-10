@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.1. المانومتر التفاضلي: معادلة الضغط والوزن النوعي</title><style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#241f18;--soft:#5c5347;--brand:#6b4ea8;--line:#d9cfbd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Amiri","Noto Naskh Arabic","Segoe UI",Tahoma,serif;font-size:19px;line-height:1.9}
+main{max-width:820px;margin:0 auto;padding:14px 14px 60px}
+a{color:var(--brand)}
+h1{font-size:26px;line-height:1.5;margin:14px 0 6px}
+h2{font-size:22px;margin:22px 0 8px}
+h3{font-size:19px;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.sub{color:var(--soft);font-size:16px}
+ul{padding-inline-start:22px}
+li{margin:4px 0}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:21px;font-weight:700}
+.en{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.7;background:#f4f0e6;border-radius:10px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--brand);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+ol{padding-inline-start:22px}
+</style></head>
+<body><main><p><a href="fluids.html">→ ميكانيكا الموائع</a></p><h1>3.1. المانومتر التفاضلي: معادلة الضغط والوزن النوعي</h1><p class="sub">ميكانيكا الموائع · المرجع: file-e734f682.pdf — تابع محاضرة 3 (ص2–3)</p><div class="en">Pressure measurement with a manometer</div><div class="card"><h3>الفكرة في جملتين</h3><div>في المانومتر التفاضلي بنمشي في أنبوبة المانومتر من نقطة لأخرى ونجمع أو نطرح (ρ g h) حسب اتجاه الحركة، ونستخدم الوزن النوعي (SG) بدل الكثافة لكل سائل. المعادلة النهائية بتحول الفرق في الضغط لفرق في الارتفاعات × g ρ الماء.</div></div><div class="card"><h3>الشرح التفصيلي</h3><h3>المعادلة الأساسية</h3><div>P_A + ρ_w g h_w + ρ_Hg g h_Hg − ρ_gly g h_gly + ρ_oil g h_oil = P_B، حيث w = ماء، Hg = زئبق، gly = جليسرين، oil = زيت.</div><h3>إعادة الترتيب بالوزن النوعي</h3><div>باستخدام تعريف الوزن النوعي (Specific gravity): P_B − P_A = SG_w ρ_w g h_w + SG_Hg ρ_w g h_Hg − SG_gly ρ_w g h_gly + SG_oil ρ_w g h_oil = g ρ_w (SG_w h_w + SG_Hg h_Hg − SG_gly h_gly + SG_oil h_oil).</div><h3>التطبيق العددي في المحاضرة</h3><div>بالتعويض: P_B − P_A = (9.81 m/s²)(1000 kg/m³)[ 1(0.6 m) + 13.5(0.2 m) − 1.26(0.45 m) + 0.88(0.1 m) ] × (1 kN / (1000 kg·m/s²)) = 27.7 kN/m² = 27.7 kPa.</div></div><div class="card"><h3>المصطلحات</h3><ul><li><span dir="ltr">Differential manometer</span> — المانومتر التفاضلي</li><li><span dir="ltr">Specific gravity (SG)</span> — الوزن النوعي</li><li><span dir="ltr">Mercury (Hg)</span> — الزئبق</li><li><span dir="ltr">Glycerin</span> — الجليسرين</li></ul></div><div class="card"><h3>تشبيه</h3><div>المانومتر زي سلم بتمشي عليه: كل درجة بتنزل بتبص على السائل اللي فيها. لو نزلت في سائل، الضغط بيزيد؛ ولو طلعت، بيقل. في الآخر بتوصل لنفس النتيجة مهما لفّيت.</div></div><div class="card"><h3>نقاط ذهبية</h3><ol><li>امشي في الأنبوبة واجمع (ρ g h) بإشارة + لو نازل و− لو طالع.</li><li>الوزن النوعي SG = الكثافة/كثافة الماء، فيوفر عليك كتابة الكثافات.</li><li>المعادلة النهائية: P_B − P_A = g ρ_w (مجموع SG·h بإشاراتها).</li><li>g = 9.81 m/s² و ρ_w = 1000 kg/m³ هما الثوابت اللي بتتعوض دايمًا.</li><li>النتيجة بوحدة kPa = kN/m².</li></ol></div><div class="card"><h3>كيف يأتي في الامتحان</h3><div>ده نوع السؤال الحسابي اللي بيجي في Q2/Q3 في ورقة الموائع: مانومتر بسوائل متعددة ومطلوب فرق الضغط. الدرجة كاملة بتحتاج: رسم المسار، الإشارات الصح، التعويض بالوحدات، والنتيجة بوحدة صحيحة.</div></div><div class="card"><h3>اختبر نفسك</h3><ol><li>في معادلة المانومتر التفاضلي، الحد ρ g h يُطرح عندما:<div class="sub">الاختيارات: ننزل في السائل / نطلع في السائل / نمر على نفس المستوى / السائل ماء</div><div class="sub">الإجابة: نطلع في السائل (ص3).</div></li><li>الوزن النوعي للزئبق في المثال المعروض 13.5.<div class="sub">الإجابة: صح (ص3).</div></li><li>نتيجة المثال في المحاضرة: P_B − P_A = …… kPa.<div class="sub">الإجابة: 27.7 (ص3).</div></li></ol></div><div class="card"><h3>الأسئلة المتوقعة في الامتحان</h3><ol><li><span class="tag">اختيار من متعدد</span> عند الصعود في سائل المانومتر يتم…</li><li><span class="tag">اختيار من متعدد</span> الوزن النوعي للماء يساوي…</li><li><span class="tag">مقالي</span> اشتق معادلة المانومتر التفاضلي لعدة سوائل، ثم احسب فرق الضغط للمثال المعطى.</li></ol></div><div class="card"><h3>النص الأصلي من المحاضرة</h3><div class="sub">صفحة file-e734f682.pdf — ص2</div><div class="en">2-Differential manometer
+Dr.Mohamed Ahmed Abd Elgaleel Elseedy</div><div class="sub">صفحة file-e734f682.pdf — ص3</div><div class="en">P_A + ρ_w g h_w + ρ_Hg g h_Hg − ρ_gly g h_gly + ρ_oil g h_oil = P_B
+Rearranging and using the definition of specific gravity:
+P_B − P_A = SG_w ρ_w g h_w + SG_Hg ρ_Hg g h_Hg − SG_gly ρ_w g h_gly + SG_oil ρ_w g h_oil
+= g ρ_w ( SG_w h_w + SG_Hg h_Hg − SG_gly h_gly + SG_oil h_oil )
+Substituting:
+P_B − P_A = (9.81 m/s²)(1000 kg/m³)[ 1(0.6 m) + 13.5(0.2 m) − 1.26(0.45 m) + 0.88(0.1 m) ] × ( 1 kN / (1000 kg·m/s²) )
+= 27.7 kN/m² = 27.7 kPa</div></div><div class="nav"><a href="fluids-1-7.html">→ الدرس السابق</a><a href="fluids-3-2.html">الدرس التالي ←</a></div></main></body></html>

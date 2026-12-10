@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.8. مسألة محلولة: لوح بين طبقتين زيت (اللزوجة وقوة السحب)</title><style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#241f18;--soft:#5c5347;--brand:#6b4ea8;--line:#d9cfbd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Amiri","Noto Naskh Arabic","Segoe UI",Tahoma,serif;font-size:19px;line-height:1.9}
+main{max-width:820px;margin:0 auto;padding:14px 14px 60px}
+a{color:var(--brand)}
+h1{font-size:26px;line-height:1.5;margin:14px 0 6px}
+h2{font-size:22px;margin:22px 0 8px}
+h3{font-size:19px;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.sub{color:var(--soft);font-size:16px}
+ul{padding-inline-start:22px}
+li{margin:4px 0}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:21px;font-weight:700}
+.en{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.7;background:#f4f0e6;border-radius:10px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--brand);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+ol{padding-inline-start:22px}
+</style></head>
+<body><main><p><a href="fluids.html">→ ميكانيكا الموائع</a></p><h1>1.8. مسألة محلولة: لوح بين طبقتين زيت (اللزوجة وقوة السحب)</h1><p class="sub">ميكانيكا الموائع · المرجع: file-2db96be3.pdf (شيت 2، مسألة 25 — ص13–14)</p><div class="en">Worked example: plate between two oil layers (viscosity and pulling force)</div><div class="card"><h3>الفكرة في جملتين</h3><div>لوح بيتحرك بين جدارين، كل وجه بيدفع فيه إجهاد قص = μ (du/dy). توزيع السرعة خطي، فالتدرج = فرق السرعة ÷ سمك الطبقة. والسرعة بتنعدم عند نقطة داخل الطبقة بتتحسب بتشابه المثلثات.</div></div><div class="card"><h3>الشرح التفصيلي</h3><h3>نص المسألة</h3><div>لوح مساحته 0.20 × 0.20 m يتحرك بسرعة +1.0 m/s، بينه وبين جدار علوي ثابت طبقة زيت سمكها h₁ = 1 mm، وتحته جدار سفلي يتحرك −0.3 m/s بطبقة سمكها h₂ = 2.6 mm. لزوجة الزيت μ = 0.027 Pa·s. المطلوب: موضع انعدام السرعة وقوة سحب اللوح.</div><h3>الخطوة 1 — موضع انعدام السرعة</h3><div>بتشابه المثلثات في الطبقة السفلية: y₀/0.3 = (2.6 − y₀)/1.0 → 1.3 y₀ = 0.78 → y₀ = 0.6 mm فوق الجدار السفلي.</div><h3>الخطوة 2 — القوة العلوية</h3><div>A = 0.04 m²، و F_upper = μ A (V − 0)/h₁ = 0.027 × 0.04 × (1.0)/0.001 = 1.08 N.</div><h3>الخطوة 3 — القوة السفلية</h3><div>فرق السرعة في الطبقة السفلية = 1.0 − (−0.3) = 1.3 m/s، و F_lower = 0.027 × 0.04 × 1.3/0.0026 = 0.54 N.</div><h3>النتيجة</h3><div>قوة السحب الكلية = 1.08 + 0.54 = 1.62 N (حساب مباشر على معطيات المسألة بالقانون τ = μ du/dy).</div></div><div class="card"><h3>المصطلحات</h3><ul><li><span dir="ltr">Shear stress  τ = μ (du/dy)</span> — إجهاد القص</li><li><span dir="ltr">Linear velocity profile</span> — توزيع سرعة خطي</li><li><span dir="ltr">Zero-velocity location (y0)</span> — موضع انعدام السرعة</li><li><span dir="ltr">Pulling force (F)</span> — قوة السحب</li></ul></div><div class="card"><h3>تشبيه</h3><div>زي ما تسحب كارت بين إيدين: الإيد اللي فوق ثابتة واللي تحت بتتحرك، فالكارت بيتعرض لقص من الوشين، والقوة اللي انت محتاجها = مجموع القوتين.</div></div><div class="card"><h3>نقاط ذهبية</h3><ol><li>τ = μ du/dy، والتدرج = ΔV/سمك الطبقة.</li><li>y₀ = 0.6 mm.</li><li>F_upper = 1.08 N، F_lower = 0.54 N.</li><li>قوة السحب الكلية ≈ 1.62 N.</li></ol></div><div class="card"><h3>كيف يأتي في الامتحان</h3><div>مسألة لزوجة بهذا الشكل بتقيس فهمك للتدرج الخطي وإشارة السرعة.</div></div><div class="card"><h3>اختبر نفسك</h3><ol><li>موضع انعدام السرعة فوق الجدار السفلي:<div class="sub">الاختيارات: 0.6 mm / 1.0 mm / 2.0 mm / 2.6 mm</div><div class="sub">الإجابة: 0.6 mm (ص14).</div></li><li>القوة على الوجه العلوي:<div class="sub">الاختيارات: 1.08 N / 0.54 N / 1.62 N / 0.027 N</div><div class="sub">الإجابة: 1.08 N (ص14).</div></li><li>قوة السحب الكلية = …… N<div class="sub">الإجابة: 1.62 N.</div></li></ol></div><div class="card"><h3>الأسئلة المتوقعة في الامتحان</h3><ol><li><span class="tag">اختيار من متعدد</span> إجهاد القص يتناسب مع…</li><li><span class="tag">اختيار من متعدد</span> توزيع السرعة الخطي يعني…</li><li><span class="tag">مقالي</span> لوح يتحرك بين جدارين بلزوجة معروفة — احسب موضع انعدام السرعة وقوة السحب.</li></ol></div><div class="card"><h3>النص الأصلي من المحاضرة</h3><div class="sub">صفحة file-2db96be3.pdf — شيت 2، مسألة 25 (ص13-14)</div><div class="en">Plate 0.20 m × 0.20 m moving at +1.0 m/s; upper gap h1 = 1 mm to a fixed wall; lower gap h2 = 2.6 mm above a wall moving at -0.3 m/s; μ = 0.027 Pa·s; velocity varies linearly.
+Zero velocity: y0/0.3 = (2.6 - y0)/1.0 =&gt; y0 = 0.6 mm.
+F_upper = μ A (V - 0)/h1 = 0.027 × 0.04 × 1.0/0.001 = 1.08 N.  F_lower = 0.027 × 0.04 × 1.3/0.0026 = 0.54 N.  F = 1.62 N.</div></div><div class="nav"><a href="fluids-3-13.html">→ الدرس السابق</a><a href="fluids-3-14.html">الدرس التالي ←</a></div></main></body></html>

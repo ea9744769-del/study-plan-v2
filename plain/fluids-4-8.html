@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.8. مسألة محلولة: توربينة محطة مائية (قدرة التوربينة والكفاءة)</title><style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#241f18;--soft:#5c5347;--brand:#6b4ea8;--line:#d9cfbd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Amiri","Noto Naskh Arabic","Segoe UI",Tahoma,serif;font-size:19px;line-height:1.9}
+main{max-width:820px;margin:0 auto;padding:14px 14px 60px}
+a{color:var(--brand)}
+h1{font-size:26px;line-height:1.5;margin:14px 0 6px}
+h2{font-size:22px;margin:22px 0 8px}
+h3{font-size:19px;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.sub{color:var(--soft);font-size:16px}
+ul{padding-inline-start:22px}
+li{margin:4px 0}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:21px;font-weight:700}
+.en{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.7;background:#f4f0e6;border-radius:10px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--brand);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+ol{padding-inline-start:22px}
+</style></head>
+<body><main><p><a href="fluids.html">→ ميكانيكا الموائع</a></p><h1>4.8. مسألة محلولة: توربينة محطة مائية (قدرة التوربينة والكفاءة)</h1><p class="sub">ميكانيكا الموائع · المرجع: file-70fdc95f.pdf (ص26–27) — ومكررة في شيت 5 (file-9cdc05c6.pdf ص5)</p><div class="en">Worked example: hydroelectric turbine (power and efficiency)</div><div class="card"><h3>الفكرة في جملتين</h3><div>المحطة المائية بتحول فرق المناسيب إلى شغل: هيد التوربينة = فرق المنسوب − الفواقد، والقدرة = معدل الكتلة × g × الهيد، وبعدها نضرب في كفاءة التوربينة-المولد عشان نطلع الكهرباء الفعلية.</div></div><div class="card"><h3>الشرح التفصيلي</h3><h3>نص المسألة (بأرقامها)</h3><div>في محطة مائية، 100 m³/s ماء بينزل من منسوب 120 m إلى توربينة. الفواقد الكلية في المواسير (من غير التوربينة) = 35 m، والكفاءة الكلية للتوربينة والمولد 80%. المطلوب: القدرة الكهربية الخارجة. (ص26)</div><h3>الافتراضات والخواص</h3><div>السريان مستقر وغير قابل للانضغاط، ومناسيب الخزانين ثابتة، وكثافة الماء 1000 kg/m³. النقطتين 1 و2 مفتوحتين للجو (P₁ = P₂ = P_atm) والسرعات مهملة (V₁ = V₂ = 0).</div><h3>الخطوة 1 — معدل الكتلة</h3><div>ṁ = ρ V̇ = 1000 × 100 = 10⁵ kg/s (ص27).</div><h3>الخطوة 2 — معادلة الطاقة</h3><div>بناخد النقطة 2 مرجع (z₂ = 0)، فمعادلة الطاقة تختصر لـ: h_turbine,e = z₁ − h_L = 120 − 35 = 85 m.</div><h3>الخطوة 3 — القدرة المثالية</h3><div>Ẇ_turbine,e = ṁ g h_turbine,e = 10⁵ × 9.81 × 85 = 83,400 kW ≈ 83.4 MW.</div><h3>الخطوة 4 — القدرة الفعلية</h3><div>Ẇ_electric = η × Ẇ_turbine,e = 0.80 × 83.4 = 66.7 MW. (ص27)</div><h3>ملاحظة المحاضرة</h3><div>كل تحسين في كفاءة التوربينة-المولد بنقطة مئوية واحدة بيزوّد التوليد بحوالي 1 MW (ص27).</div></div><div class="card"><h3>المصطلحات</h3><ul><li><span dir="ltr">Hydroelectric power plant</span> — محطة طاقة مائية</li><li><span dir="ltr">Turbine head (h_turbine,e)</span> — هيد التوربينة (المستخرج)</li><li><span dir="ltr">Mass flow rate (ṁ)</span> — معدل السريان الكتلي</li><li><span dir="ltr">Turbine-generator efficiency (η)</span> — كفاءة التوربينة والمولد</li><li><span dir="ltr">Head loss (h_L)</span> — الفواقد (فقد الهيد)</li></ul></div><div class="card"><h3>تشبيه</h3><div>زي شلال بيشغل طاحونة: فرق المناسيب 120 متر، بس 35 متر منه بيتهدر في المواسير، فالباقي 85 متر هو اللي بيلف التوربينة، وبعدين الترس بيخسر 20% من القدرة.</div></div><div class="card"><h3>نقاط ذهبية</h3><ol><li>هيد التوربينة = فرق المنسوب − الفواقد (120 − 35 = 85 m).</li><li>القدرة = ṁ g h، وبالوحدات: 1 kJ/kg = 1000 m²/s².</li><li>الكفاءة تُضرب في القدرة المثالية: 0.80 × 83.4 = 66.7 MW.</li><li>معدل الكتلة ṁ = ρ V̇ = 10⁵ kg/s.</li><li>الفواقد «من غير التوربينة» — يعني متحسبهاش جوه هيد التوربينة.</li></ol></div><div class="card"><h3>كيف يأتي في الامتحان</h3><div>دي مسألة «حسابية بإجابة نموذجية كاملة» على نفس نمط سؤال القدرة في ورقة الموائع: معطيات → معادلة طاقة → قدرة → كفاءة.</div></div><div class="card"><h3>اختبر نفسك</h3><ol><li>هيد التوربينة في المسألة يساوي:<div class="sub">الاختيارات: 120 m / 85 m / 35 m / 155 m</div><div class="sub">الإجابة: 85 m = 120 − 35 (ص27).</div></li><li>القدرة المثالية للتوربينة:<div class="sub">الاختيارات: 83.4 MW / 66.7 MW / 10 MW / 120 MW</div><div class="sub">الإجابة: 83.4 MW (ص27).</div></li><li>القدرة الكهربية الفعلية = … × القدرة المثالية<div class="sub">الإجابة: كفاءة التوربينة-المولد (0.80) → 66.7 MW (ص27).</div></li></ol></div><div class="card"><h3>الأسئلة المتوقعة في الامتحان</h3><ol><li><span class="tag">اختيار من متعدد</span> هيد التوربينة = ؟</li><li><span class="tag">اختيار من متعدد</span> القدرة المثالية = ؟</li><li><span class="tag">اختيار من متعدد</span> القدرة الكهربية بعد الكفاءة = ؟</li><li><span class="tag">مقالي</span> حل المسألة: 100 m³/s، منسوب 120 m، فواقد 35 m، كفاءة 80% — أوجد القدرة الكهربية الخارجة.</li></ol></div><div class="card"><h3>النص الأصلي من المحاضرة</h3><div class="sub">صفحة file-70fdc95f.pdf — ص26</div><div class="en">In a hydroelectric power plant, 100 m³/s of water flows from an elevation of 120 m to a turbine, where electric power is generated (Fig. 5–55). The total irreversible head loss in the piping system from point 1 to point 2 (excluding the turbine unit) is determined to be 35 m. If the overall efficiency of the turbine–generator is 80 percent, estimate the electric power output.
+SOLUTION The available head, flow rate, head loss, and efficiency of a hydroelectric turbine are given. The electric power output is to be determined.
+Assumptions 1 The flow is steady and incompressible. 2 Water levels at the reservoir and the discharge site remain constant.
+Properties We take the density of water to be 1000 kg/m³.</div><div class="sub">صفحة file-70fdc95f.pdf — ص27</div><div class="en">Analysis The mass flow rate of water through the turbine is
+ṁ = ρV̇ = (1000 kg/m³)(100 m³/s) = 10⁵ kg/s
+We take point 2 as the reference level, and thus z₂ = 0. Also, both points 1 and 2 are open to the atmosphere (P₁ = P₂ = P_atm) and the flow velocities are negligible at both points (V₁ = V₂ = 0). Then the energy equation for steady, incompressible flow reduces to
+P₁/ρg + α₁V₁²/2g + z₁ + h_pump,u = P₂/ρg + α₂V₂²/2g + z₂ + h_turbine,e + h_L
+h_turbine,e = z₁ − h_L
+Substituting, the extracted turbine head and the corresponding turbine power are
+h_turbine,e = z₁ − h_L = 120 − 35 = 85 m
+Ẇ_turbine,e = ṁ g h_turbine,e = (10⁵ kg/s)(9.81 m/s²)(85 m)(1 kJ/kg / 1000 m²/s²) = 83,400 kW
+Therefore, a perfect turbine–generator would generate 83,400 kW of electricity from this resource. The electric power generated by the actual unit is
+Ẇ_electric = η_turbine-gen Ẇ_turbine,e = (0.80)(83.4 MW) = 66.7 MW
+Discussion Note that the power generation would increase by almost 1 MW for each percentage point improvement in the efficiency of the turbine–generator unit.</div></div><div class="nav"><a href="fluids-4-7.html">→ الدرس السابق</a><a href="fluids-4-9.html">الدرس التالي ←</a></div></main></body></html>

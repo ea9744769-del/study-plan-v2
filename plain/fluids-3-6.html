@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.6. معادلة الاستمرارية (Continuity equation)</title><style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#241f18;--soft:#5c5347;--brand:#6b4ea8;--line:#d9cfbd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Amiri","Noto Naskh Arabic","Segoe UI",Tahoma,serif;font-size:19px;line-height:1.9}
+main{max-width:820px;margin:0 auto;padding:14px 14px 60px}
+a{color:var(--brand)}
+h1{font-size:26px;line-height:1.5;margin:14px 0 6px}
+h2{font-size:22px;margin:22px 0 8px}
+h3{font-size:19px;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.sub{color:var(--soft);font-size:16px}
+ul{padding-inline-start:22px}
+li{margin:4px 0}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:21px;font-weight:700}
+.en{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.7;background:#f4f0e6;border-radius:10px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--brand);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+ol{padding-inline-start:22px}
+</style></head>
+<body><main><p><a href="fluids.html">→ ميكانيكا الموائع</a></p><h1>3.6. معادلة الاستمرارية (Continuity equation)</h1><p class="sub">ميكانيكا الموائع · المرجع: file-e734f682.pdf (محاضرة 3، ص13–20)</p><div class="en">The continuity equation</div><div class="card"><h3>الفكرة في جملتين</h3><div>لو مائع بيدخل ماسورة بمعدل معين، لازم يخرج بنفس المعدل — إلا لو فيه مكان في النص بيضيف أو يسحب مائع. المعادلة: ρ₁A₁v₁ = ρ₂A₂v₂، ولو المائع غير قابل للانضغاط تبقى A₁v₁ = A₂v₂.</div></div><div class="card"><h3>الشرح التفصيلي</h3><h3>نص المعادلة</h3><div>معدل السريان الكتلي (ρ A v) ليه نفس القيمة في أي موضع على طول أنبوبة لها مدخل واحد ومخرج واحد: ρ₁ A₁ v₁ = ρ₂ A₂ v₂ (السريان المستقر).</div><h3>الرموز</h3><div>ρ كثافة المائع (kg/m³)، A مساحة مقطع الأنبوبة (m²)، v سرعة المائع. ووحدة معدل السريان الكتلي kg/s (ص16).</div><h3>المائع غير القابل للانضغاط</h3><div>لو ρ ثابتة: A₁v₁ = A₂v₂، وبما إن Q = Av يبقى Q ثابت على طول الأنبوبة (ص17).</div><h3>اختبار الفهم (ص19–20)</h3><div>ماء بيمر في خمسة مقاطع (A, B, C, D, E): السرعة تزيد حيث المقطع يضيق، وتقل حيث يتسع، وتفضل ثابتة حيث المقطع مايتغيّرش. الإجابة الصحيحة (د): تزيد في B، تقل في D، ثابتة في A و C و E.</div></div><div class="card"><h3>المصطلحات</h3><ul><li><span dir="ltr">Continuity equation</span> — معادلة الاستمرارية</li><li><span dir="ltr">Steady flow</span> — السريان المستقر</li><li><span dir="ltr">Single entry / single exit</span> — مدخل واحد ومخرج واحد</li><li><span dir="ltr">Cross-sectional area (A)</span> — مساحة المقطع</li></ul></div><div class="card"><h3>تشبيه</h3><div>زي طابور ناس بيدخل من باب ويخرج من باب تاني: عدد اللي بيدخل في الدقيقة = عدد اللي بيخرج، مهما كان البابين مختلفين في العرض (بس سرعة المرور تتغيّر).</div></div><div class="card"><h3>نقاط ذهبية</h3><ol><li>ρ₁A₁v₁ = ρ₂A₂v₂</li><li>مائع غير قابل للانضغاط → A₁v₁ = A₂v₂ (و Q ثابت).</li><li>المقطع يضيق → السرعة تزيد.</li><li>المعادلة تفترض مدخل واحد ومخرج واحد ومفيش إضافة أو سحب.</li><li>وحدة معدل السريان الكتلي kg/s.</li></ol></div><div class="card"><h3>كيف يأتي في الامتحان</h3><div>سؤال «ماذا يحدث للسرعة عند تضييق المقطع؟» + مسألة فوهة/خرطوم حسابية.</div></div><div class="card"><h3>اختبر نفسك</h3><ol><li>معادلة الاستمرارية لمائع غير قابل للانضغاط:<div class="sub">الاختيارات: A₁v₁ = A₂v₂ / P₁ = P₂ / v₁ = v₂ / ρ₁ = ρ₂</div><div class="sub">الإجابة: A₁v₁ = A₂v₂ (ص17).</div></li><li>السرعة تزيد في المقطع الأوسع.<div class="sub">الإجابة: غلط — تزيد في الأضيق (ص19–20).</div></li><li>معدل السريان الكتلي يساوي …… × المساحة × السرعة<div class="sub">الإجابة: الكثافة ρ (ص16).</div></li></ol></div><div class="card"><h3>الأسئلة المتوقعة في الامتحان</h3><ol><li><span class="tag">اختيار من متعدد</span> A₁v₁ = A₂v₂ بتفترض…</li><li><span class="tag">اختيار من متعدد</span> السرعة تزيد في المقطع…</li><li><span class="tag">مقالي</span> اكتب معادلة الاستمرارية، واشرح متى تتحول إلى A₁v₁ = A₂v₂، مع رسم ماسورة متغيّرة المقطع.</li></ol></div><div class="card"><h3>النص الأصلي من المحاضرة</h3><div class="sub">صفحة file-e734f682.pdf — ص13</div><div class="en">Continuity Equation</div><div class="sub">صفحة file-e734f682.pdf — ص14</div><div class="en">The Equation of Continuity
+Equation of continuity: If a fluid enters one end of a pipe at a certain rate (e.g., 5 kilograms per second), then fluid must also leave at the same rate, assuming that there are no places between the entry and exit points to add or remove fluid.
+The mass of fluid per second (e.g., 5 kg/s) that flows through a tube is called the mass flow rate.</div><div class="sub">صفحة file-e734f682.pdf — ص15</div><div class="en">Mass flow rate at position 2
+Mass flow rate at position 1
+m2
+  2 A2 v2
+t
+m1
+ 1 A1v1
+t</div><div class="sub">صفحة file-e734f682.pdf — ص16</div><div class="en">EQUATION OF CONTINUITY
+The mass flow rate (  Av) has the same value at every position along a tube that has a single entry and a single exit point for fluid flow. For two positions along such a tube; For Steady Flow:
+1 A1v1   2 A2 v 2
+ = fluid density (kg/m3)
+A = cross-sectional area of tube (m2) v = fluid speed (m2)
+SI Unit of Mass Flow Rate: kg/s</div><div class="sub">صفحة file-e734f682.pdf — ص17</div><div class="en">Incompressible fluid
+A1v1=A2v2
+Q = Volume flow rate = Av</div><div class="sub">صفحة file-e734f682.pdf — ص19</div><div class="en">Check Your Understanding 3
+Water flows from left to right through the five sections (A, B,
+C, D, E) of the pipe shown in the drawing. In which section(s) does the water speed increase, decrease, and remain constant?
+Treat the water as an incompressible fluid.</div><div class="sub">صفحة file-e734f682.pdf — ص20</div><div class="en">Velocity
+Increases
+Velocity
+Decreases a.
+A, B
+D, E
+C b.
+D
+B
+A, C, E c.
+D, E
+A, B
+C d.
+B
+D
+A, C, E e.
+A, B
+C, D
+E d
+Velocity
+Constant</div></div><div class="nav"><a href="fluids-3-5.html">→ الدرس السابق</a><a href="fluids-3-7.html">الدرس التالي ←</a></div></main></body></html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.5. التصريف ومعدل السريان الكتلي ومتوسط السرعة</title><style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#241f18;--soft:#5c5347;--brand:#6b4ea8;--line:#d9cfbd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Amiri","Noto Naskh Arabic","Segoe UI",Tahoma,serif;font-size:19px;line-height:1.9}
+main{max-width:820px;margin:0 auto;padding:14px 14px 60px}
+a{color:var(--brand)}
+h1{font-size:26px;line-height:1.5;margin:14px 0 6px}
+h2{font-size:22px;margin:22px 0 8px}
+h3{font-size:19px;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.sub{color:var(--soft);font-size:16px}
+ul{padding-inline-start:22px}
+li{margin:4px 0}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:21px;font-weight:700}
+.en{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.7;background:#f4f0e6;border-radius:10px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;font-size:16px}
+.tag{display:inline-block;font-size:14px;color:var(--brand);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+ol{padding-inline-start:22px}
+</style></head>
+<body><main><p><a href="fluids.html">→ ميكانيكا الموائع</a></p><h1>3.5. التصريف ومعدل السريان الكتلي ومتوسط السرعة</h1><p class="sub">ميكانيكا الموائع · المرجع: file-e734f682.pdf (محاضرة 3، ص11–12)</p><div class="en">Discharge, mass flow rate and mean velocity</div><div class="card"><h3>الفكرة في جملتين</h3><div>التصريف Q هو حجم المائع اللي بيعدّي في الثانية، ومعدل السريان الكتلي ṁ هو كتلته في الثانية. لو السرعة منتظمة Q = V·A، ومتوسط السرعة = Q ÷ A.</div></div><div class="card"><h3>الشرح التفصيلي</h3><h3>التصريف (Discharge / Volume flow rate)</h3><div>Q = V·A بوحدة m³/s. النقطة (dot product) معناها إننا بناخد مركبة السرعة العمودية على المساحة بس. ولو السرعة متغيّرة على المقطع: Q = ∫ V·dA.</div><h3>معدل السريان الكتلي</h3><div>ṁ = ρ V·A بوحدة kg/s، ولو الكثافة ثابتة: ṁ = ρ Q.</div><h3>متوسط السرعة</h3><div>V̄ = V_avg = Q / A — يعني التصريف مقسوم على مساحة المقطع.</div><h3>مثال 1 (ص12)</h3><div>ماء بسرعة 10 m/s في ماسورة قطرها 1 cm: Q = V × (π/4) D² = 10 × (π/4)(0.01)² = 7.85×10⁻⁴ m³/s، و ṁ = 1000 × Q = 0.785 kg/s.</div><h3>مثال 2 (ص12)</h3><div>لو السرعة مايلة بزاوية 30° على المقطع: Q = V·A cos30° = 6.798×10⁻⁴ m³/s، و ṁ = 0.679 kg/s.</div></div><div class="card"><h3>المصطلحات</h3><ul><li><span dir="ltr">Discharge / Volume flow rate (Q)</span> — التصريف / معدل السريان الحجمي</li><li><span dir="ltr">Mass flow rate (ṁ)</span> — معدل السريان الكتلي</li><li><span dir="ltr">Mean velocity (V̄)</span> — متوسط السرعة</li><li><span dir="ltr">Cross-sectional area (A)</span> — مساحة المقطع</li></ul></div><div class="card"><h3>تشبيه</h3><div>زي عدّاد المية: بيعدّ لترات في الثانية (Q). لو عايز تعرف كام كيلوجرام في الثانية، تضرب في كثافة المية (ṁ = ρQ).</div></div><div class="card"><h3>نقاط ذهبية</h3><ol><li>Q = V·A  (m³/s)</li><li>ṁ = ρ Q  (kg/s)</li><li>V_avg = Q / A</li><li>لو السرعة مايلة على المقطع، خد المركبة العمودية: V cosθ.</li><li>D بالسنتيمتر لازم تتحول لمتر قبل الحساب.</li></ol></div><div class="card"><h3>كيف يأتي في الامتحان</h3><div>سؤال حسابي مباشر في Q2/Q3: معطى قطر وسرعة → مطلوب Q و ṁ.</div></div><div class="card"><h3>اختبر نفسك</h3><ol><li>وحدة التصريف Q:<div class="sub">الاختيارات: kg/s / m³/s / m/s / N/m²</div><div class="sub">الإجابة: m³/s (ص11).</div></li><li>ماء بسرعة 10 m/s في ماسورة قطر 1 cm، التصريف =<div class="sub">الاختيارات: 7.85×10⁻⁴ m³/s / 0.785 m³/s / 3.14×10⁻² m³/s / 10 m³/s</div><div class="sub">الإجابة: 7.85×10⁻⁴ m³/s (ص12).</div></li><li>ṁ = ρ × ……<div class="sub">الإجابة: Q (التصريف) → 0.785 kg/s في المثال.</div></li></ol></div><div class="card"><h3>الأسئلة المتوقعة في الامتحان</h3><ol><li><span class="tag">اختيار من متعدد</span> وحدة ṁ هي…</li><li><span class="tag">اختيار من متعدد</span> Q = V·A cosθ معناها…</li><li><span class="tag">مقالي</span> احسب التصريف ومعدل السريان الكتلي لماء بسرعة 10 m/s في ماسورة قطرها 1 cm.</li></ol></div><div class="card"><h3>النص الأصلي من المحاضرة</h3><div class="sub">صفحة file-e734f682.pdf — ص11</div><div class="en">Rate of flow
+- Discharge or Volume flow rate, Q {m³/s}
+  For a fluid with constant velocity: Q = V·A
+  The dot product means that the velocity component normal to the area.
+  For a fluid with variable velocity: Q = ∫ V·dA
+- Mass Flow Rate, ṁ , {kg/s}
+  Constant velocity: ṁ = ρ V·A
+  Variable velocity and constant density: ṁ = ρ ∫ V·dA = ρ Q
+- Mean Velocity: V̄ = V_avg = Q / A</div><div class="sub">صفحة file-e734f682.pdf — ص12</div><div class="en">Example: Find the volume and mass flow rate of water.
+V = 10 m/s , D = 1 cm
+Solution:
+Q = V·A = V × (π/4) D² = 10 × (π/4) (0.01)² = 7.85 × 10⁻⁴ m³/s
+ṁ = ρ Q = 1000 × 7.85 × 10⁻⁴ = 0.785 kg/s
+Example: Find the volume and mass flow rate of water.
+Solution:
+Q = V·A cos 30° = 6.798 × 10⁻⁴ m³/s
+ṁ = ρ Q = 0.679 kg/s</div></div><div class="nav"><a href="fluids-3-4.html">→ الدرس السابق</a><a href="fluids-3-6.html">الدرس التالي ←</a></div></main></body></html>
