@@ -1,0 +1,1 @@
+{"EXAMS_PAPERS": [{"id": "T1", "subjectId": "fluids", "title": "ورقة فيها رسمة", "minutes": 20, "marks": 4, "format": "mixed", "paper": [{"n": 1, "type": "mcq", "marks": 4, "ar": "سؤال ورقة فيه رسمة", "options": ["أ) واحد", "ب) اتنين"], "answer": "ب) اتنين", "ref": "ص 5", "image": "fluids/fig-test.png"}]}]}
