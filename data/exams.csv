@@ -1,1 +1,45 @@
-{"EXAMS":[{"id":"fluids-final-2026","subjectId":"fluids","title":"فاينل ميكانيكا الموائع","date":"2026-01-03","pages":5,"format":"Q1 اختيار (30) · Q2 (25) · Q3 (25) · Q4 (20)"},{"id":"safety-final-2026","subjectId":"safety","title":"فاينل أمن صناعي (120 درجة)","date":"2026-01-14","pages":5,"format":"اختيار من متعدد + صح/خطأ + صور إشارات","signs":5},{"id":"fibers-final-2025","subjectId":"fibers","title":"امتحان شعيرات (WEV 308) — ترم أول 2025/2026","date":"","pages":3,"format":"س1 اختيار (8 أسئلة) + 4 أسئلة مقالية × 20 درجة"},{"id":"props-midterm","subjectId":"props","title":"نموذج ميدتيرم خواص مواد","date":"","pages":1,"format":"أسئلة على الاختبارات"}]}
+{
+ "EXAMS": [
+  {
+   "id": "fluids-final-2026",
+   "subjectId": "fluids",
+   "title": "فاينل ميكانيكا الموائع",
+   "date": "2026-01-03",
+   "pages": 5,
+   "format": "Q1 اختيار (30) · Q2 (25) · Q3 (25) · Q4 (20)"
+  },
+  {
+   "id": "safety-final-2026",
+   "subjectId": "safety",
+   "title": "فاينل أمن صناعي (120 درجة)",
+   "date": "2026-01-14",
+   "pages": 5,
+   "format": "اختيار من متعدد + صح/خطأ + صور إشارات",
+   "signs": 5
+  },
+  {
+   "id": "fibers-final-2025",
+   "subjectId": "fibers",
+   "title": "امتحان شعيرات (WEV 308) — ترم أول 2025/2026",
+   "date": "",
+   "pages": 3,
+   "format": "س1 اختيار (8 أسئلة) + 4 أسئلة مقالية × 20 درجة"
+  },
+  {
+   "id": "props-midterm",
+   "subjectId": "props",
+   "title": "نموذج ميدتيرم خواص مواد",
+   "date": "",
+   "pages": 1,
+   "format": "أسئلة على الاختبارات"
+  },
+  {
+   "id": "props-final-2026",
+   "subjectId": "props",
+   "title": "فاينل خواص مواد واختباراتها (WEV 307)",
+   "date": "2026-01-05",
+   "pages": 1,
+   "format": "س1 (20): العوامل المؤثرة على خواص الأقمشة وكيفية اختبارها — Abrasion + Tensile strength & Elongation · س2 (40): Twist contraction وحساب النمرة + منحنى الإجهاد والإنفعال للقطن والصوف + تأثير عدد البرمات على المتانة + ترتيب الخيوط Nm/Tex/Ne · س3 (40): Moisture content مقابل Moisture regain + Commercial mass + Fiber migration + حساب الدنير + Zoning technique مقابل Core sampling"
+  }
+ ]
+}
