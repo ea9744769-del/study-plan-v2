@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
-  <rect width="420" height="420" fill="#ffffff"/>
-  <g transform="translate(10,10)">
-    <!-- أطراف المعين -->
-    <polygon points="200,20 380,200 20,200" fill="#d62828" stroke="#111" stroke-width="3"/>
-    <polygon points="200,380 380,200 20,200" fill="#ffffff" stroke="#111" stroke-width="3"/>
-    <polygon points="20,200 200,20 200,380" fill="#1d5fa8" stroke="#111" stroke-width="3"/>
-    <polygon points="380,200 200,20 200,380" fill="#f4c20d" stroke="#111" stroke-width="3"/>
-    <!-- الأرقام -->
-    <text x="200" y="120" font-size="58" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Arial">2</text>
-    <text x="95" y="215" font-size="58" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Arial">2</text>
-    <text x="305" y="215" font-size="58" font-weight="700" fill="#111111" text-anchor="middle" font-family="Arial">2</text>
-    <text x="200" y="310" font-size="46" font-weight="700" fill="#111111" text-anchor="middle" font-family="Arial">K</text>
-    <!-- تسميات -->
-    <text x="200" y="40" font-size="17" fill="#ffffff" text-anchor="middle" font-family="Arial">FLAMMABILITY</text>
-    <text x="72" y="205" font-size="15" fill="#ffffff" text-anchor="middle" font-family="Arial" transform="rotate(-45 72 205)">HEALTH</text>
-    <text x="330" y="205" font-size="15" fill="#111" text-anchor="middle" font-family="Arial" transform="rotate(45 330 205)">REACTIVITY</text>
-    <text x="200" y="358" font-size="15" fill="#111" text-anchor="middle" font-family="Arial">SPECIAL</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="500" viewBox="0 0 440 500">
+  <rect width="440" height="500" fill="#ffffff"/>
+  <!-- ماسة NFPA: فوق أحمر · شمال أزرق · يمين أصفر · تحت أبيض -->
+  <polygon points="220,20 420,220 20,220" fill="#D32F2F" stroke="#111" stroke-width="4"/>
+  <polygon points="220,420 420,220 20,220" fill="#FFFFFF" stroke="#111" stroke-width="4"/>
+  <polygon points="20,220 220,20 220,420" fill="#1565C0" stroke="#111" stroke-width="4"/>
+  <polygon points="420,220 220,20 220,420" fill="#FBC02D" stroke="#111" stroke-width="4"/>
+  <!-- الأرقام جوه الأرباع -->
+  <text x="220" y="200" font-size="78" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Arial">2</text>
+  <text x="140" y="255" font-size="78" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Arial">2</text>
+  <text x="300" y="255" font-size="78" font-weight="700" fill="#111111" text-anchor="middle" font-family="Arial">2</text>
+  <text x="220" y="320" font-size="62" font-weight="700" fill="#111111" text-anchor="middle" font-family="Arial">K</text>
+  <!-- مفتاح الألوان -->
+  <g font-family="Arial" font-size="17">
+    <rect x="30" y="440" width="20" height="18" fill="#D32F2F" stroke="#111"/>
+    <text x="58" y="455" fill="#111">FLAMMABILITY (top) = 2</text>
+    <rect x="240" y="440" width="20" height="18" fill="#1565C0" stroke="#111"/>
+    <text x="268" y="455" fill="#111">HEALTH (left) = 2</text>
+    <rect x="30" y="468" width="20" height="18" fill="#FBC02D" stroke="#111"/>
+    <text x="58" y="483" fill="#111">REACTIVITY (right) = 2</text>
+    <rect x="240" y="468" width="20" height="18" fill="#FFFFFF" stroke="#111"/>
+    <text x="268" y="483" fill="#111">SPECIAL (bottom) = K</text>
   </g>
-  <text x="210" y="412" font-size="18" fill="#111" text-anchor="middle" font-family="Arial">NFPA Fire Diamond — 2 / 2 / 2 + K</text>
 </svg>
